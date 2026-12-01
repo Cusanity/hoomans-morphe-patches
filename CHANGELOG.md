@@ -1,3 +1,9 @@
+## [1.55.0](https://github.com/Cusanity/hoomans-morphe-patches/compare/v1.54.0...v1.55.0) (2026-12-01)
+
+### ✨ New Features
+
+* **finch:** support version 3.73.243 ([d93314c](https://github.com/Cusanity/hoomans-morphe-patches/commit/d93314c2745d99975ec201e02263649f00e19856))
+
 ## [1.54.0](https://github.com/Cusanity/hoomans-morphe-patches/compare/v1.53.0...v1.54.0) (2026-11-08)
 
 ### ✨ New Features
